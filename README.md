@@ -4,7 +4,7 @@
 
 <img src="thesis.svg" width="100%" alt="Staffelwacht, thesis in progress: predicting multi-agent pipeline failures from hidden states at agent handoffs."/>
 
-<img src="projects.svg" width="100%" alt="OpsPilot AI: Monitor, Diagnose, Remediate, Escalate, Postmortem. Cognitent: Sources, Kafka, Chunking, Dedup, pgvector."/>
+<img src="projects.svg" width="100%" alt="OpsPilot AI: Monitor, Diagnose, Remediate, Escalate, Postmortem. Cognitent: Sources, Kafka, Chunking, Dedup, pgvector. FaultSense (in development): Vibration, CNN detect, Agent, FFT tools, Diagnosis."/>
 
 ## 🛠 Tech Stack
 
