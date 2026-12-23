@@ -1,36 +1,10 @@
-<h1 align="center">Hi <img src="https://github.com/rahulkarda/rahulkarda/blob/main/wave.gif?raw=true" width="30" alt="wave"/>, I'm Oshadha Marasinghe</h1>
+<img src="hero.svg" width="100%" alt="Oshadha Marasinghe, AI/ML engineer. Animated edge detection feeding a multi-agent pipeline."/>
 
-<p align="center"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=900&center=true&vCenter=true&width=650&lines=AI%2FML+Engineer;Edge+AI+on+Jetson+and+Hailo;Multi-Agent+LLM+Systems;3%2B+years+in+production" alt="AI/ML Engineer"/></p>
+<p align="center"><a href="https://www.linkedin.com/in/oshadha-marasinghe-296a10157/">LinkedIn</a> · <a href="mailto:oshadhamarasinghe@gmail.com">Email</a></p>
 
-<img align="right" height="260" src="https://c.tenor.com/flflC6GFzO8AAAAd/sultan-alrefaei-programmer.gif" alt="Coding"/>
+<img src="thesis.svg" width="100%" alt="Staffelwacht, thesis in progress: predicting multi-agent pipeline failures from hidden states at agent handoffs."/>
 
-- 🎓 M.Eng. student at **LBTU**, on Erasmus+ at **Hochschule Offenburg**
-- ⚡ **30+ FPS** threat detection on edge devices
-- 🚀 **~2x** lower inference latency with INT8
-- 🔭 Researching failure prediction in multi-agent LLM pipelines
-- 📫 **oshadhamarasinghe@gmail.com**
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/oshadha-marasinghe-296a10157/)
-
-<br clear="both"/>
-
-## Now researching
-
-> **Staffelwacht:** can we predict that a multi-agent LLM pipeline will fail by reading hidden states at each agent handoff?
-
-Master's thesis, in progress.
-
-## Projects
-
-### OpsPilot AI
-Five agents that take a cloud incident from detection to postmortem, with human approval before risky steps.<br>
-`Monitor → Diagnose → Remediate → Escalate → Postmortem`<br>
-<sub>LangGraph · LangChain · GPT-4o-mini · Llama 3 · Prometheus · Kubernetes API · FastAPI</sub>
-
-### Cognitent
-Multi-tenant RAG platform that ingests documents, web pages and feeds asynchronously, then chunks and deduplicates them.<br>
-`Sources → Kafka → Semantic chunking → pgvector`<br>
-<sub>Python · FastAPI · Kafka · PostgreSQL · Llama 3 · CrewAI · Docker</sub>
+<img src="projects.svg" width="100%" alt="OpsPilot AI: Monitor, Diagnose, Remediate, Escalate, Postmortem. Cognitent: Sources, Kafka, Chunking, Dedup, pgvector."/>
 
 ## 🛠 Tech Stack
 
