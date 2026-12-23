@@ -1,82 +1,65 @@
-<h1 align="center">Hi <img src="https://github.com/rahulkarda/rahulkarda/blob/main/wave.gif?raw=true" width="30">, I'm Oshadha Marasinghe</h1>
-<h3 align="center">
+<div align="center">
 
-Programmer | Traveller | Learner | Gamer
-<img src="https://c.tenor.com/flflC6GFzO8AAAAd/sultan-alrefaei-programmer.gif" align="right" height="300">
-</h3>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=180&section=header&text=Oshadha%20Eshan%20Marasinghe&fontSize=38&fontColor=ffffff" width="100%" alt="Oshadha Eshan Marasinghe"/>
 
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&center=true&vCenter=true&width=600&lines=AI%2FML+Engineer;Edge+AI+and+Computer+Vision;Multi-Agent+LLM+Systems" alt="AI/ML Engineer"/>
 
-- 🎓 I’m a student at **University of Colombo School of Computing**
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square)](https://www.linkedin.com/in/oshadha-marasinghe-296a10157/)
+[![Email](https://img.shields.io/badge/Email-333333?style=flat-square&logo=gmail&logoColor=white)](mailto:oshadhamarasinghe@gmail.com)
 
-- 👯 I’m looking to collaborate on **Open Source**
+</div>
 
-- 💬 Ask me about **Anything**
+<img align="right" width="260" src="https://c.tenor.com/flflC6GFzO8AAAAd/sultan-alrefaei-programmer.gif" alt="Coding"/>
 
-- 📫 How to reach me **oshadhamarasinghe@gmail.com**
+I have 3+ years of experience taking computer vision and LLM agent systems into production, from edge devices to Kubernetes. I'm currently doing an M.Eng. in Information Technologies at LBTU (Latvia), with an Erasmus+ semester at Hochschule Offenburg (Germany).
 
+## Highlights
 
-### Connect with me:
+- **30+ FPS** real-time threat detection on Jetson Orin, Raspberry Pi 5 + Hailo-8 and i.MX8M-Plus + Hailo-8
+- **~2x lower inference latency** with TensorRT INT8 quantization of YOLOv8s, at maintained accuracy
+- **15+ customer edge devices** managed through an OTA update system I built
+- **Zero-downtime releases** on Kubernetes with Argo CD GitOps
 
+## Current research
 
-[<img align="left" alt="Oshadha Marasinghe | YouTube" width="22px" src="https://icon-library.com/images/facebook-svg-icon/facebook-svg-icon-29.jpg" />][facebook]
-[<img align="left" alt="oshadhaeshan | LinkedIn" width="22px" src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/LinkedIn_icon.svg/2048px-LinkedIn_icon.svg.png" />][linkedin]
-<!-- [<img align="left" alt="Oshadha Marasinghe | Twitter" width="22px" src="https://cdn-icons-png.flaticon.com/512/906/906377.png" />][telegram]
-[<img align="left" alt="oshadhaeshan | LinkedIn" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/linkedin.svg" />][linkedin]
-[<img align="left" alt="Oshadha Marasinghe | Instagram" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/instagram.svg" />][instagram] -->
+**Staffelwacht** (master's thesis, in progress): predicting failures in multi-agent LLM pipelines from hidden states at agent handoffs.
 
-<br />
+## Projects
 
-### 🛠 &nbsp;Tech Stack
+| Project | What it does | Stack |
+|---|---|---|
+| **Cognitent** | Multi-tenant RAG knowledge platform with asynchronous ingestion, semantic chunking and deduplication | FastAPI, Kafka, pgvector, CrewAI, Docker |
+| **OpsPilot AI** | 5-agent incident response system with human approval gates and automated postmortems | LangGraph, FastAPI, Kubernetes, Prometheus, Grafana |
 
+## Experience
 
-![JavaScript](https://img.shields.io/badge/-JavaScript-05122A?style=flat&logo=javascript)&nbsp;
-![React](https://img.shields.io/badge/-React-05122A?style=flat&logo=react)&nbsp;
-![Angular](https://img.shields.io/badge/-Angular-05122A?style=flat&logo=Angular&logoColor=dd1b16)&nbsp;
-![React Native](https://img.shields.io/badge/-React%20Native-05122A?style=flat&logo=react)&nbsp;
-![Flutter](https://img.shields.io/badge/-Flutter-05122A?style=flat&logo=flutter)&nbsp;
-![Node.js](https://img.shields.io/badge/-Node.js-05122A?style=flat&logo=node.js)&nbsp;
-![Express.js](https://img.shields.io/badge/-Express.js-05122A?style=flat&logo=express)&nbsp;
-![Spring boot](https://img.shields.io/badge/-Spring%20boot-05122A?style=flat&logo=spring-boot)&nbsp;
-![Material Design](https://img.shields.io/badge/-Material%20Design-05122A?style=flat&logo=material-design&logoColor=563D7C)
-![Material UI](https://img.shields.io/badge/-Material%20UI-05122A?style=flat&logo=mui&logoColor=0000FF)
-![Bootstrap](https://img.shields.io/badge/-Bootstrap-05122A?style=flat&logo=bootstrap&logoColor=563D7C)\
-![Python](https://img.shields.io/badge/-Python-05122A?style=flat&logo=python)&nbsp;
-![Java](https://img.shields.io/badge/-Java-05122A?style=flat&logo=Java)&nbsp;
-![HTML](https://img.shields.io/badge/-HTML-05122A?style=flat&logo=HTML5)&nbsp;
-![CSS](https://img.shields.io/badge/-CSS-05122A?style=flat&logo=CSS3&logoColor=1572B6)&nbsp;
-![Git](https://img.shields.io/badge/-Git-05122A?style=flat&logo=git)&nbsp;
-![GitHub](https://img.shields.io/badge/-GitHub-05122A?style=flat&logo=github)&nbsp;
-![Markdown](https://img.shields.io/badge/-Markdown-05122A?style=flat&logo=markdown)\
-![Visual Studio Code](https://img.shields.io/badge/-Visual%20Studio%20Code-05122A?style=flat&logo=visual-studio-code&logoColor=007ACC)&nbsp;
-![Android Studio](https://img.shields.io/badge/-Android%20Studio-05122A?style=flat&logo=android-studio&logoColor=3DDC84)&nbsp;
-![Intellij Idea](https://img.shields.io/badge/-Intellij%20Idea-05122A?style=flat&logo=intellij-idea)&nbsp;
-<br />
-### Profile Visitors 
-![visitor badge](https://visitor-badge.glitch.me/badge?page_id=oshadha123.visitor-badge&left_color=blue&right_color=yellow)
-<br />
+**AI/ML Engineer, promiseQ GmbH** (Berlin, 11/2022 to 12/2025)<br>
+Edge detection and tracking pipelines, a multi-agent LLM system for alert and incident handling, and the cloud backend.
 
-[![Oshadha's github activity graph](https://activity-graph.herokuapp.com/graph?username=oshadha123&bg_color=ffffff&color=777777&line=ff5200&point=1adbce&area=true&hide_border=true)](https://github.com/oshadha123/github-readme-activity-graph)
+## Tech stack
 
+**Languages**<br>
+<img src="https://skillicons.dev/icons?i=python,cpp,ts" alt="Languages"/>
 
-<h3 align="left">Technologies</h3>
-<h4 align="left">Programming Languages:</h4>
+**ML**<br>
+<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,sklearn,opencv" alt="ML"/>
 
-<p align="left"> <a href="https://www.cprogramming.com/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cs/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="csharp" width="40" height="40"/> </a><a href="https://www.java.com" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a><a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a><a href="https://www.python.org" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a></p>
+**MLOps and cloud**<br>
+<img src="https://skillicons.dev/icons?i=docker,kubernetes,gitlab,terraform,linux,aws" alt="MLOps and cloud"/>
 
-<h4 align="left">Frameworks and Libraries:</h4>
-<a href="https://reactjs.org/" target="_blank"> <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a7/React-icon.svg/2300px-React-icon.svg.png" alt="css3" width="40" height="35"/> </a><a href="https://angular.io/" target="_blank"> <img src="https://flyclipart.com/thumbs/x-1920-41-angular-icon-svg-1237225.png" alt="css3" width="40" height="40"/> </a><a href="https://flutter.dev/" target="_blank"> <img src="https://miro.medium.com/max/1000/1*ilC2Aqp5sZd1wi0CopD1Hw.png" alt="css3" width="40" height="40"/> </a><a href="https://spring.io/projects/spring-boot/" target="_blank"> <img src="https://miro.medium.com/max/700/1*-uckV8DOh3l0bCvqZ73zYg.png" alt="css3" width="80" height="40"/> </a><a href="https://nodejs.org/en/" target="_blank"> <img src="https://www.svgrepo.com/show/303658/nodejs-1-logo.svg" alt="css3" width="40" height="40"/> </a><a href="https://expressjs.com/" target="_blank"> <img src="https://upload.wikimedia.org/wikipedia/commons/6/64/Expressjs.png" alt="css3" width="90" height="40"/> </a><a href="https://material.io/design" target="_blank"> <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c7/Google_Material_Design_Logo.svg/1024px-Google_Material_Design_Logo.svg.png" alt="css3" width="40" height="40"/> </a><a href="https://getbootstrap.com" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a><a href="https://redux.js.org/" target="_blank"> <img src="https://banner2.cleanpng.com/20180511/zie/kisspng-redux-react-javascript-vue-js-single-page-applicat-5af5cde3d3a5e8.2671715915260584678669.jpg" alt="bootstrap" width="70" height="40"/> </a></p>
+**Backend and data**<br>
+<img src="https://skillicons.dev/icons?i=fastapi,postgres,redis,kafka,prometheus,grafana" alt="Backend and data"/>
 
-<h4 align="left">Databases:</h4>
-<a href="https://www.mysql.com/" target="_blank"> <img src="https://upload.wikimedia.org/wikipedia/labs/8/8e/Mysql_logo.png" alt="css3" width="80" height="40"/> </a><a href="https://www.mongodb.com/" target="_blank"> <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/93/MongoDB_Logo.svg/2560px-MongoDB_Logo.svg.png" alt="css3" width="120" height="40"/> </a><a href="https://firebase.google.com/" target="_blank"> <img src="https://e7.pngegg.com/pngimages/119/167/png-clipart-firebase-cloud-messaging-google-developers-software-development-kit-google-angle-triangle-thumbnail.png" alt="css3" width="40" height="40"/> </a></p>
+**LLMs and agents:** CrewAI, LangGraph, LangChain, MCP, RAG, fine-tuning<br>
+**Edge AI:** Jetson, Hailo-8, TensorRT, ONNX, CUDA, DeepStream
 
-<h4 align="left">Other:</h4>
-<a href="https://git-scm.com/" target="_blank"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a><a href="https://www.linux.org/" target="_blank"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a><a href="https://trello.com/en" target="_blank"> <img src="https://cdn4.iconfinder.com/data/icons/logos-and-brands/512/339_Trello_logo-512.png" alt="linux" width="40" height="40"/> </a></p>
+## GitHub stats
 
-
-<p><img width="494" align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=oshadha123&langs_count=8&show_icons=true&locale=en&layout=compact" /></p>
-
-<p><img align="center" src="https://github-readme-stats.vercel.app/api?username=oshadha123&theme=default&show_icons=true" /></p>
-
-
-[facebook]: https://facebook.com/oshadha-marasinghe
-[linkedin]: https://www.linkedin.com/in/oshadha-marasinghe-296a10157/
+<div align="center">
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=oshadha123&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=oshadha123&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages"/>
+<br>
+<img src="https://streak-stats.demolab.com?user=oshadha123&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
+<br>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=oshadha123&theme=tokyo-night&hide_border=true&area=true" width="100%" alt="Activity graph"/>
+</div>
