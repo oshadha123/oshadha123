@@ -1,6 +1,8 @@
 <img src="hero.svg" width="100%" alt="Oshadha Marasinghe, AI/ML engineer. Animated edge detection feeding a multi-agent pipeline."/>
 
-<p align="center"><a href="https://www.linkedin.com/in/oshadha-marasinghe-296a10157/">LinkedIn</a> · <a href="mailto:oshadhamarasinghe@gmail.com">Email</a></p>
+<a href="https://ask-oshadha.vercel.app"><img src="ask.svg" width="100%" alt="Ask my AI about my experience. Chat with Ask Oshadha."/></a>
+
+<p align="center"><a href="https://ask-oshadha.vercel.app"><b>Ask my AI</b></a> · <a href="https://www.linkedin.com/in/oshadha-marasinghe-296a10157/">LinkedIn</a> · <a href="mailto:oshadhamarasinghe@gmail.com">Email</a></p>
 
 <img src="thesis.svg" width="100%" alt="Staffelwacht, thesis in progress: predicting multi-agent pipeline failures from hidden states at agent handoffs."/>
 
